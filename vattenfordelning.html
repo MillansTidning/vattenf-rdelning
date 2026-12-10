@@ -32,12 +32,13 @@
 <div class="actions no-print"><button id="print" type="button">Skriv ut / spara som PDF</button><button id="save" class="secondary" type="button">Spara uppgifter</button><button id="load" class="secondary" type="button">Öppna sparade uppgifter</button><input id="file" type="file" accept=".json,application/json" class="hidden"></div></section></main>
 <script>
 const $=id=>document.getElementById(id), money=n=>new Intl.NumberFormat('sv-SE',{style:'currency',currency:'SEK'}).format(n), fmt=n=>new Intl.NumberFormat('sv-SE',{maximumFractionDigits:3}).format(n);
+const num=value=>{const parsed=Number.parseFloat(String(value??'').trim().replace(/\s/g,'').replace(',','.'));return Number.isFinite(parsed)?parsed:0;};
 const rows=()=>[...$('households').querySelectorAll('.row')];
 function selectedPeriod(){const custom=$('period').value.trim();if(custom)return custom;const q=+$('quarter').value,y=+$('year').value;const ranges={1:'1 jan–31 mar',2:'1 apr–30 jun',3:'1 jul–30 sep',4:'1 okt–31 dec'};return ranges[q]+' '+y;}
 function data(){
  const households=rows().map(r=>{
-  const previous=Number(r.querySelector('.house-previous').value)||0;
-  const current=Number(r.querySelector('.house-current').value)||0;
+  const previous=num(r.querySelector('.house-previous').value);
+  const current=num(r.querySelector('.house-current').value);
   return {
    name:r.querySelector('.house-name').value.trim()||'Hushåll',
    previous:previous,
@@ -51,11 +52,11 @@ function data(){
   year:$('year').value,
   customPeriod:$('period').value,
   vat:25,
-  fixed:Number($('fixed').value)||0,
-  units:Number($('units').value)||0,
-  variable1:Number($('variable1').value)||0,
-  variable2:Number($('variable2').value)||0,
-  variable:(Number($('variable1').value)||0)+(Number($('variable2').value)||0),
+  fixed:num($('fixed').value),
+  units:num($('units').value),
+  variable1:num($('variable1').value),
+  variable2:num($('variable2').value),
+  variable:(num($('variable1').value))+(num($('variable2').value)),
   households:households
  };
 }
