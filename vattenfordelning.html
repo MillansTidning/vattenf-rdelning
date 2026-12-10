@@ -1,6 +1,6 @@
 <!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fördelning av faktura för vatten och avlopp</title>
 <style>
-*{box-sizing:border-box}body{font:16px system-ui,Arial;background:#f3f6f7;color:#17283d;margin:0;padding:22px}.wrap{max-width:950px;margin:auto}h1{margin:0 0 5px;font-size:2rem}h2{font-size:1.15rem;color:#245b65;margin:0 0 14px}.muted{color:#63717b;font-size:.9rem}.panel{background:white;border:1px solid #dce4e8;border-radius:13px;padding:19px;margin:15px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field label{display:block;font-weight:650;margin-bottom:5px;font-size:.92rem}input{width:100%;padding:10px;border:1px solid #bdcbd2;border-radius:8px;font:inherit}.field small{color:#697783}.row{display:grid;grid-template-columns:1.4fr 1fr auto;gap:10px;align-items:end;margin:10px 0}button{border:0;border-radius:8px;padding:11px 14px;background:#245b65;color:white;font:inherit;font-weight:650;cursor:pointer}.secondary{background:#e8f0f1;color:#214c55}.remove{background:#f8e9e7;color:#96392e}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;border-bottom:1px solid #e1e8eb;text-align:left}th{background:#18364f;color:white}td.num,th:last-child{text-align:right;white-space:nowrap}.total{font-weight:800;font-size:1.2rem}.hidden{display:none}@media(max-width:620px){body{padding:12px}.grid{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}.row .name{grid-column:1/-1}.row button{grid-column:2}}@page{size:A4 landscape;margin:8mm}@media print{header p{display:none!important}body{background:white;padding:0;font-size:9pt}.input-panel,.no-print{display:none!important}.panel{border:0;padding:0}.wrap{max-width:none;width:100%}.result-panel{display:block}.result-panel h2{font-size:13pt;margin-bottom:5px}.result-panel .total{font-size:13pt;margin:6px 0}.result-panel table{font-size:8pt}.result-panel th,.result-panel td{padding:4px 5px}.calculation-detail{display:block;margin-top:10px;break-inside:avoid;font-size:8pt}.calculation-detail h3{font-size:10pt;margin:0 0 4px}.calculation-detail p{font-size:8pt;margin:5px 0}th{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+*{box-sizing:border-box}body{font:16px system-ui,Arial;background:#f3f6f7;color:#17283d;margin:0;padding:22px}.wrap{max-width:950px;margin:auto}h1{margin:0 0 5px;font-size:2rem}h2{font-size:1.15rem;color:#245b65;margin:0 0 14px}.muted{color:#63717b;font-size:.9rem}.panel{background:white;border:1px solid #dce4e8;border-radius:13px;padding:19px;margin:15px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.field label{display:block;font-weight:650;margin-bottom:5px;font-size:.92rem}input{width:100%;padding:10px;border:1px solid #bdcbd2;border-radius:8px;font:inherit}.field small{color:#697783}.row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:10px;align-items:end;margin:10px 0}button{border:0;border-radius:8px;padding:11px 14px;background:#245b65;color:white;font:inherit;font-weight:650;cursor:pointer}.secondary{background:#e8f0f1;color:#214c55}.remove{background:#f8e9e7;color:#96392e}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;border-bottom:1px solid #e1e8eb;text-align:left}th{background:#18364f;color:white}td.num,th:last-child{text-align:right;white-space:nowrap}.total{font-weight:800;font-size:1.2rem}.hidden{display:none}@media(max-width:620px){body{padding:12px}.grid{grid-template-columns:1fr}.row{grid-template-columns:1fr 1fr}.row .name{grid-column:1/-1}}@page{size:A4 landscape;margin:8mm}@media print{header p{display:none!important}body{background:white;padding:0;font-size:9pt}.input-panel,.no-print{display:none!important}.panel{border:0;padding:0}.wrap{max-width:none;width:100%}.result-panel{display:block}.result-panel h2{font-size:13pt;margin-bottom:5px}.result-panel .total{font-size:13pt;margin:6px 0}.result-panel table{font-size:7pt}.result-panel th,.result-panel td{padding:3px 4px}.calculation-detail{display:block;margin-top:10px;break-inside:avoid;font-size:8pt}.calculation-detail h3{font-size:10pt;margin:0 0 4px}.calculation-detail p{font-size:8pt;margin:5px 0}th{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 .calculation-detail{display:none}.fixed-value{padding:10px 12px;border:1px solid #d5d9df;border-radius:8px;background:#f5f6f7;font-weight:600;min-height:20px}@media print{.result-panel .calculation-detail{display:block!important;visibility:visible!important}.result-panel .calculation-detail table{display:table!important}.result-panel .calculation-detail tr{display:table-row!important}.result-panel .calculation-detail td{display:table-cell!important}.result-table-wrap thead th:nth-child(n+2):nth-child(-n+5){text-align:right!important}}\n</style></head><body><main class="wrap"><header><h1>Fördelning av faktura för vatten och avlopp</h1></header>
 <section class="panel input-panel"><h2>1. Fakturauppgifter</h2><div class="grid">
 <div class="field">
@@ -15,16 +15,16 @@
 <small>Om fältet lämnas tomt används valt kvartal och år.</small>
 </div>
 <div class="field"><label>Moms</label><div class="fixed-value">25 %</div></div>
-<div class="field"><label for="fixed">Fast avgift (kr)</label><input id="fixed" type="number" min="0" step="1" value="0"></div>
-<div class="field"><label for="units">Bostadsenhetsavgift (kr)</label><input id="units" type="number" min="0" step="1" value="0"></div>
-<div class="field"><label for="variable1">Rörlig avgift – fakturerad förbrukning (kr)</label><input id="variable1" type="number" min="0" step="1" value="0"></div><div class="field"><label for="variable2">Rörlig avgift – uppskattad månad (kr)</label><input id="variable2" type="number" min="0" step="1" value="0"><small>De två rörliga avgifterna summeras automatiskt.</small></div></div></section>
+<div class="field"><label for="fixed">Fast avgift (kr)</label><input id="fixed" type="text" inputmode="decimal" value="0"></div>
+<div class="field"><label for="units">Bostadsenhetsavgift (kr)</label><input id="units" type="text" inputmode="decimal" value="0"></div>
+<div class="field"><label for="variable1">Rörlig avgift – fakturerad förbrukning (kr)</label><input id="variable1" type="text" inputmode="decimal" value="0"></div><div class="field"><label for="variable2">Rörlig avgift – uppskattad månad (kr)</label><input id="variable2" type="text" inputmode="decimal" value="0"><small>De två rörliga avgifterna summeras automatiskt.</small></div></div></section>
 <section class="panel input-panel"><h2>2. Hushåll och vattenförbrukning</h2><div id="households">
-<div class="row"><div class="field name"><label>Hushåll 1</label><input class="house-name" value="Alex/Natalie"></div><div class="field"><label>Förbrukning (m³)</label><input class="house-use" type="number" min="0" step="1" value="0"></div></div>
-<div class="row"><div class="field name"><label>Hushåll 2</label><input class="house-name" value="Waldemarsson"></div><div class="field"><label>Förbrukning (m³)</label><input class="house-use" type="number" min="0" step="1" value="0"></div></div>
-<div class="row"><div class="field name"><label>Hushåll 3</label><input class="house-name" value="Moberg"></div><div class="field"><label>Förbrukning (m³)</label><input class="house-use" type="number" min="0" step="1" value="0"></div></div></div>
+<div class="row meter-row"><div class="field name"><label>Hushåll 1</label><input class="house-name" value="Alex/Natalie"></div><div class="field"><label>Tidigare mätarställning (m³)</label><input class="house-previous" type="text" inputmode="decimal" value="0"></div><div class="field"><label>Aktuell mätarställning (m³)</label><input class="house-current" type="text" inputmode="decimal" value="0"></div></div>
+<div class="row meter-row"><div class="field name"><label>Hushåll 2</label><input class="house-name" value="Waldemarsson"></div><div class="field"><label>Tidigare mätarställning (m³)</label><input class="house-previous" type="text" inputmode="decimal" value="0"></div><div class="field"><label>Aktuell mätarställning (m³)</label><input class="house-current" type="text" inputmode="decimal" value="0"></div></div>
+<div class="row meter-row"><div class="field name"><label>Hushåll 3</label><input class="house-name" value="Moberg"></div><div class="field"><label>Tidigare mätarställning (m³)</label><input class="house-previous" type="text" inputmode="decimal" value="0"></div><div class="field"><label>Aktuell mätarställning (m³)</label><input class="house-current" type="text" inputmode="decimal" value="0"></div></div></div>
 <div class="actions"><button id="calc" type="button">Beräkna</button></div>
 <p class="muted">Fast avgift och bostadsenhetsavgift delas lika. Rörlig avgift fördelas efter angiven förbrukning. Moms läggs på respektive andel.</p></section>
-<section class="panel result-panel"><h2>3. Sammanställning</h2><div id="periodOut" class="muted">Välj period och fyll i uppgifterna, klicka sedan på Beräkna.</div><p class="total" id="grandTotal">Totalt: –</p><div class="result-table-wrap" style="overflow-x:auto"><table><thead><tr><th>Hushåll</th><th>Förbrukning</th><th>Andel</th><th>Fast del inkl. moms</th><th>Rörlig del inkl. moms</th><th>Att betala</th></tr></thead><tbody id="resultBody"></tbody><tfoot><tr><th colspan="5">Summa</th><th id="sumOut" class="num">–</th></tr></tfoot></table></div><p class="muted" id="method"></p>
+<section class="panel result-panel"><h2>3. Sammanställning</h2><div id="periodOut" class="muted">Välj period och fyll i uppgifterna, klicka sedan på Beräkna.</div><p class="total" id="grandTotal">Totalt: –</p><div class="result-table-wrap" style="overflow-x:auto"><table><thead><tr><th>Hushåll</th><th>Tidigare mätarställning</th><th>Aktuell mätarställning</th><th>Förbrukning</th><th>Andel</th><th>Fast del inkl. moms</th><th>Rörlig del inkl. moms</th><th>Att betala</th></tr></thead><tbody id="resultBody"></tbody><tfoot><tr><th colspan="7">Summa</th><th id="sumOut" class="num">–</th></tr></tfoot></table></div><p class="muted" id="method"></p>
 <div class="calculation-detail"><h3>Underlag för beräkning</h3>
 <table><tbody id="invoiceBreakdown"></tbody></table>
 <p class="muted">Fördelningsprincip: Fast avgift och bostadsenhetsavgift delas lika mellan hushållen. Rörlig förbrukningsavgift fördelas i proportion till respektive hushålls angivna m³. Därefter läggs 25 % moms på varje andel.</p>
@@ -34,15 +34,58 @@
 const $=id=>document.getElementById(id), money=n=>new Intl.NumberFormat('sv-SE',{style:'currency',currency:'SEK'}).format(n), fmt=n=>new Intl.NumberFormat('sv-SE',{maximumFractionDigits:3}).format(n);
 const rows=()=>[...$('households').querySelectorAll('.row')];
 function selectedPeriod(){const custom=$('period').value.trim();if(custom)return custom;const q=+$('quarter').value,y=+$('year').value;const ranges={1:'1 jan–31 mar',2:'1 apr–30 jun',3:'1 jul–30 sep',4:'1 okt–31 dec'};return ranges[q]+' '+y;}
-function data(){return {period:selectedPeriod(),quarter:$('quarter').value,year:$('year').value,customPeriod:$('period').value,vat:25,fixed:+$('fixed').value||0,units:+$('units').value||0,variable1:+$('variable1').value||0,variable2:+$('variable2').value||0,variable:(+$('variable1').value||0)+(+$('variable2').value||0),households:rows().map(r=>({name:r.querySelector('.house-name').value.trim()||'Hushåll',use:Math.max(0,+r.querySelector('.house-use').value||0)}))};}
-function calc(){let d=data(),n=d.households.length,use=d.households.reduce((s,h)=>s+h.use,0),factor=1.25,base=d.fixed+d.units,total=(base+d.variable)*factor;$('periodOut').textContent='Period: '+(d.period||'Ej angiven');$('grandTotal').textContent='Totalt: '+money(total);$('sumOut').textContent=money(total);$('resultBody').replaceChildren();d.households.forEach(h=>{let share=use?h.use/use:0,f=base/n*factor,v=d.variable*share*factor,amount=Math.round((f+v)*100)/100,tr=document.createElement('tr');[h.name,fmt(h.use)+' m³',(share*100).toLocaleString('sv-SE',{maximumFractionDigits:2})+' %',money(f),money(v),money(amount)].forEach((x,i)=>{let td=document.createElement('td');td.textContent=x;if(i)td.className='num';tr.append(td)});$('resultBody').append(tr)});$('method').textContent='Fasta avgifter och bostadsenhetsavgift delas lika. Rörlig avgift fördelas efter angiven förbrukning. Moms: 25 %. Belopp avrundas till ören.';
-let net=d.fixed+d.units+d.variable, vatAmount=net*.25;
-let breakdown=[['Fast avgift',money(d.fixed)],['Bostadsenhetsavgift',money(d.units)],['Rörlig avgift – fakturerad förbrukning',money(d.variable1)],['Rörlig avgift – uppskattad månad',money(d.variable2)],['Summa rörliga avgifter',money(d.variable)],['Summa exkl. moms',money(net)],['Moms 25 %',money(vatAmount)],['Summa inkl. moms',money(total)]];
-$('invoiceBreakdown').replaceChildren();breakdown.forEach(([label,value])=>{let tr=document.createElement('tr');[label,value].forEach((v,i)=>{let td=document.createElement('td');td.textContent=v;if(i===1)td.style.textAlign='right';tr.append(td)});$('invoiceBreakdown').append(tr);});}
-document.querySelectorAll('input:not([type=file])').forEach(el=>el.addEventListener('focus',function(){this.select()}));
+function data(){
+ const households=rows().map(r=>{
+  const previous=Number(r.querySelector('.house-previous').value)||0;
+  const current=Number(r.querySelector('.house-current').value)||0;
+  return {
+   name:r.querySelector('.house-name').value.trim()||'Hushåll',
+   previous:previous,
+   current:current,
+   use:current-previous
+  };
+ });
+ return {
+  period:selectedPeriod(),
+  quarter:$('quarter').value,
+  year:$('year').value,
+  customPeriod:$('period').value,
+  vat:25,
+  fixed:Number($('fixed').value)||0,
+  units:Number($('units').value)||0,
+  variable1:Number($('variable1').value)||0,
+  variable2:Number($('variable2').value)||0,
+  variable:(Number($('variable1').value)||0)+(Number($('variable2').value)||0),
+  households:households
+ };
+}
+function calc(){
+ let d=data(),n=d.households.length;
+ const invalid=d.households.find(h=>h.current<h.previous);
+ if(invalid){alert('Aktuell mätarställning kan inte vara lägre än tidigare mätarställning för '+invalid.name+'. Kontrollera värdena.');return;}
+ let use=d.households.reduce((s,h)=>s+h.use,0),factor=1.25,base=d.fixed+d.units,total=(base+d.variable)*factor;
+ $('periodOut').textContent='Period: '+(d.period||'Ej angiven');
+ $('grandTotal').textContent='Totalt: '+money(total);
+ $('sumOut').textContent=money(total);
+ $('resultBody').replaceChildren();
+ d.households.forEach(h=>{
+  let share=use?h.use/use:0,f=base/n*factor,v=d.variable*share*factor,amount=Math.round((f+v)*100)/100,tr=document.createElement('tr');
+  [h.name,fmt(h.previous)+' m³',fmt(h.current)+' m³',fmt(h.use)+' m³',(share*100).toLocaleString('sv-SE',{maximumFractionDigits:2})+' %',money(f),money(v),money(amount)].forEach((x,i)=>{let td=document.createElement('td');td.textContent=x;if(i)td.className='num';tr.append(td)});
+  $('resultBody').append(tr);
+ });
+ $('method').textContent='Förbrukning = aktuell mätarställning − tidigare mätarställning. Fasta avgifter och bostadsenhetsavgift delas lika. Rörlig avgift fördelas efter beräknad förbrukning. Moms: 25 %. Belopp avrundas till ören.';
+ let net=d.fixed+d.units+d.variable,vatAmount=net*.25;
+ let breakdown=[['Fast avgift',money(d.fixed)],['Bostadsenhetsavgift',money(d.units)],['Rörlig avgift – fakturerad förbrukning',money(d.variable1)],['Rörlig avgift – uppskattad månad',money(d.variable2)],['Summa rörliga avgifter',money(d.variable)],['Summa exkl. moms',money(net)],['Moms 25 %',money(vatAmount)],['Summa inkl. moms',money(total)]];
+ $('invoiceBreakdown').replaceChildren();
+ breakdown.forEach(([label,value])=>{let tr=document.createElement('tr');[label,value].forEach((v,i)=>{let td=document.createElement('td');td.textContent=v;if(i===1)td.style.textAlign='right';tr.append(td)});$('invoiceBreakdown').append(tr);});
+}
+document.querySelectorAll('input:not([type=file])').forEach(el=>{
+ el.addEventListener('focus',function(){this.select();});
+ el.addEventListener('click',function(){this.select();});
+});
 $('calc').onclick=calc;$('print').onclick=()=>print();
 $('save').onclick=()=>{let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify(data(),null,2)],{type:'application/json'}));a.href=u;a.download='vattenfordelning.json';a.click();URL.revokeObjectURL(u)};
-$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let d=JSON.parse(await e.target.files[0].text());$('quarter').value=d.quarter??'4';$('year').value=d.year??'2026';$('period').value=d.customPeriod??'';['fixed','units'].forEach(k=>$(k).value=d[k]??0);$('variable1').value=d.variable1??d.variable??0;$('variable2').value=d.variable2??0;rows().forEach((r,i)=>{let h=(d.households||[])[i];if(h){r.querySelector('.house-name').value=h.name??'';r.querySelector('.house-use').value=h.use??0;}});alert('Uppgifterna har lästs in. Klicka på Beräkna för att uppdatera sammanställningen.')}catch{alert('Filen kunde inte läsas.')}e.target.value=''};
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let d=JSON.parse(await e.target.files[0].text());$('quarter').value=d.quarter??'4';$('year').value=d.year??'2026';$('period').value=d.customPeriod??'';['fixed','units'].forEach(k=>$(k).value=d[k]??0);$('variable1').value=d.variable1??d.variable??0;$('variable2').value=d.variable2??0;rows().forEach((r,i)=>{let h=(d.households||[])[i];if(h){r.querySelector('.house-name').value=h.name??'';r.querySelector('.house-previous').value=h.previous??0;r.querySelector('.house-current').value=h.current??h.use??0;}});alert('Uppgifterna har lästs in. Klicka på Beräkna för att uppdatera sammanställningen.')}catch{alert('Filen kunde inte läsas.')}e.target.value=''};
 $('periodOut').textContent='Välj period och fyll i uppgifterna, klicka sedan på Beräkna.';
 $('grandTotal').textContent='Totalt: –';$('sumOut').textContent='–';
 </script></body></html>
